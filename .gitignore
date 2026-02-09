@@ -1,0 +1,7 @@
+# 量化投资入门项目
+
+## 忽略文件
+__pycache__/
+*.pyc
+output/*.png
+.env
